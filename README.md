@@ -1,4 +1,4 @@
-# Craft-Qt5 BluePrints 
+# Craft-Qt5 Blueprints 
 
 Fork of KDE's Craft Blueprints for MY personal use. I am not a programmer, I just want Qt5 KolourPaint for Windows. 
 
