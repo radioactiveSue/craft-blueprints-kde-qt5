@@ -1,9 +1,13 @@
-<!--
-    SPDX-License-Identifier: CC0-1.0
-    SPDX-FileCopyrightText: 2022 Harald Sitter <sitter@kde.org>
--->
+# Craft-Qt5 BluePrints 
 
-# Branches
+Fork of KDE's Craft Blueprints for MY personal use. I am not a programmer, I just want Qt5 KolourPaint for Windows. 
 
-- `master`: update to existing stuff goes here
-- `dev`: ... unless it has chance of breaking everything and the kitchen sink then it goes here. Also, new caches go here.
+## Changes: 
+
+- Renamed branch "master" to "master-qt6". 
+- Renamed branch "qt5-lts" to "master". 
+
+## In-Progress Changes: 
+- Changing any links that lead to KF6 to links that lead to KF5. 
+- Changing any links that lead to Qt6 to links that lead to Qt5. 
+- Fork repositories and rename branches of said repositories when necessary to change KF6 and Qt6 links to KF5 and Qt6 Links.
